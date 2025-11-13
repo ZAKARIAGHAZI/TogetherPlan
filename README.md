@@ -1,0 +1,1 @@
+��# FillRouge Cahier de charge:https://docs.google.com/document/d/1IfHxF0xjYpJUJeF5hdT1yW9OucZJoHZoQIh5tARLg2g/edit?usp=sharing Trello:https://trello.com/w/togetherplanplantogethereasily/home Diagrammes:https://drive.google.com/drive/folders/19JWRRA9I9LPfA2WfEPi_UWVO_wricCNQ
